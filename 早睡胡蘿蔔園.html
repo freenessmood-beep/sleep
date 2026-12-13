@@ -1,0 +1,162 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>早睡胡蘿蔔園</title>
+<meta name="claude:search" content="BELLA 和 ISLA 的早睡集點表。爸媽按按鈕記錄誰在晚上10點或9:30前上床，累積胡蘿蔔，一根等於10元，也可以扣除兌換。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<style>
+/* 版面：上方日期與規則，兩個小孩各一塊菜園，手機上下排 */
+:root{--bg:#e9f3ee;--card:#fbfefc;--ink:#2c332c;--mute:#5f6e65;--line:#cbded3;--carrot:#e8701a;--carrot-ink:#a94a05;--leaf:#2f7d4a;--soil:#8a5a3b;--soil-bg:#f0e4d8;--on:#fff;--f:'Huninn','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121c1a;--card:#1b2825;--ink:#e8f0ea;--mute:#9db0a5;--line:#314540;--carrot:#f28a35;--carrot-ink:#ffac66;--leaf:#6cc488;--soil:#c9996f;--soil-bg:#2e2620;--on:#1c1206;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121c1a;--card:#1b2825;--ink:#e8f0ea;--mute:#9db0a5;--line:#314540;--carrot:#f28a35;--carrot-ink:#ffac66;--leaf:#6cc488;--soil:#c9996f;--soil-bg:#2e2620;--on:#1c1206;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f);font-size:16px;line-height:1.5}
+*{box-sizing:border-box}
+main{max-width:860px;margin:0 auto;padding-block:24px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:16px}
+h1{margin:0;font-size:1.9rem;font-weight:400}h2,h3{margin:0;font-weight:400}
+p{margin:0}
+.mute{color:var(--mute);font-size:.9rem}
+.top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px;max-width:100%}
+#status{min-height:1.5em;color:var(--carrot-ink)}
+.kids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+.kid{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:grid;gap:14px;min-width:0}
+.kid h2{font-size:1.6rem;letter-spacing:.06em}
+.bal{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.bal b{font-size:3rem;font-weight:400;color:var(--carrot-ink);font-variant-numeric:tabular-nums;line-height:1}
+.money{font-size:1.4rem;color:var(--leaf)}
+.patch{background:var(--soil-bg);border-bottom:6px solid var(--soil);border-radius:14px;padding:10px;display:flex;flex-wrap:wrap;gap:2px;min-height:64px;align-content:flex-end}
+.patch svg{width:26px;height:40px}
+.patch .mute{align-self:center;margin:auto}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:.8rem;color:var(--mute)}
+.week span{display:block;margin-top:2px;border:1px dashed var(--line);border-radius:8px;padding:6px 0;color:var(--ink);min-height:36px}
+.week .got span{border:1px solid var(--carrot);background:var(--soil-bg)}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+button{font:inherit;cursor:pointer;border-radius:14px;border:2px solid var(--carrot);background:transparent;color:var(--ink);padding:10px;min-height:48px}
+button.big{background:var(--carrot);color:var(--on)}
+button[aria-pressed="true"]{outline:3px solid var(--leaf);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+button small{display:block;font-size:.8rem}
+.link{border:0;min-height:36px;padding:4px 8px;text-decoration:underline;color:var(--mute);font-size:.9rem}
+.redeem{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:1px solid var(--line);padding-top:12px}
+.redeem input{width:72px}
+.redeem button{border-color:var(--leaf)}
+ul{list-style:none;margin:8px 0 0;padding:0;font-size:.95rem}
+li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;color:var(--mute)}
+</style>
+<main>
+  <header class="top">
+    <div><h1>早睡胡蘿蔔園</h1><p class="mute">10:00 前上床 1 根・9:30 前上床 2 根・1 根 = $10</p></div>
+    <label class="mute">記錄哪一晚 <input type="date" id="night"></label>
+  </header>
+  <p id="status" role="status">讀取紀錄中…</p>
+  <div class="kids" id="kids"></div>
+</main>
+<script>
+const KIDS=[['bella','BELLA'],['isla','ISLA']];
+const $=(s,el=document)=>el.querySelector(s);
+const CARROT='<svg viewBox="0 0 26 40" aria-hidden="true"><path d="M13 14C9 9 6 6 7 2c4 1 6 5 6 9 0-4 2-8 6-9 1 4-2 8-6 12z" style="fill:var(--leaf)"/><path d="M5 16c0-5 16-5 16 0 0 7-6 19-8 23-2-4-8-16-8-23z" style="fill:var(--carrot)"/></svg>';
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+/* 中午以前算前一晚 */
+const tonight=()=>iso(new Date(Date.now()-12*36e5));
+const night=$('#night');let touched=false,db=null;
+night.value=night.max=tonight();
+const state={},ready={},busy={},confirming={};
+
+for(const [id,name] of KIDS){
+  const c=document.createElement('section');c.className='kid';c.id=id;
+  c.innerHTML=`<h2>${name}</h2>
+  <div class="bal"><p><b class="n">–</b> 根胡蘿蔔</p><p class="money"></p></div>
+  <div class="patch"></div>
+  <p class="cheer"></p>
+  <div class="week"></div>
+  <div class="btns">
+    <button data-v="1">10:00 前上床<small>＋1 根</small></button>
+    <button class="big" data-v="2">9:30 前上床<small>＋2 根（含獎勵）</small></button>
+  </div>
+  <button class="link undo" hidden>取消這一晚的紀錄</button>
+  <form class="redeem" novalidate><label for="r-${id}">兌換</label><input id="r-${id}" type="number" min="1" step="1" value="1" inputmode="numeric"><span>根</span><button>扣除</button><span class="mute worth"></span></form>
+  <details><summary>最近紀錄</summary><ul></ul></details>`;
+  $('#kids').append(c);
+  c.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>save(id,{nights:{[night.value]:+b.dataset.v}},`${name} 得到 ${b.dataset.v} 根胡蘿蔔！`));
+  $('.undo',c).onclick=()=>save(id,{nights:{[night.value]:0}},`已取消 ${name} 這一晚的紀錄`);
+  const input=$('input',c);
+  input.oninput=()=>{confirming[id]=0;render(id)};
+  $('form',c).onsubmit=e=>{
+    e.preventDefault();
+    const n=+input.value;
+    if(!Number.isInteger(n)||n<1||n>balance(id))return;
+    if(confirming[id]!==n){confirming[id]=n;render(id);return}
+    confirming[id]=0;
+    save(id,{redeems:{['r'+Date.now()]:{n,date:iso(new Date())}}},`${name} 兌換 ${n} 根，請給 $${n*10}`);
+  };
+}
+
+const data=id=>({nights:{},redeems:{},...(state[id]||{})});
+const sum=a=>a.reduce((x,y)=>x+y,0);
+function balance(id){const d=data(id);return sum(Object.values(d.nights))-sum(Object.values(d.redeems).map(r=>r.n))}
+
+async function save(id,patch,msg){
+  if(!db||!ready[id]||busy[id]||!night.value)return;
+  busy[id]=true;render(id);
+  try{
+    const ref=db.doc('kids/'+id);
+    if(state[id])await ref.update(patch);
+    else await ref.set({nights:{},redeems:{},...patch});
+    $('#status').textContent=msg;
+  }catch(e){$('#status').textContent='沒有存成功，請再按一次。如果一直失敗，可能是這個帳號只能查看。'}
+  busy[id]=false;render(id);
+}
+
+function render(id){
+  const c=document.getElementById(id),d=data(id),ok=ready[id],bal=balance(id),sel=night.value;
+  $('.n',c).textContent=ok?bal:'–';
+  $('.money',c).textContent=ok?'= $'+bal*10:'';
+  $('.patch',c).innerHTML=!ok?'':bal>0?CARROT.repeat(Math.min(bal,60))+(bal>60?`<span>＋${bal-60}</span>`:''):'<span class="mute">今晚早點睡，種下第一根</span>';
+  const got=d.nights[sel]||0;
+  c.querySelectorAll('[data-v]').forEach(b=>{b.disabled=!ok||busy[id]||!sel;b.setAttribute('aria-pressed',got===+b.dataset.v)});
+  $('.undo',c).hidden=!got;$('.undo',c).disabled=busy[id];
+  /* 連續天數：從所選那晚往回算，那晚還沒記錄就從前一晚起 */
+  const base=new Date((sel||tonight())+'T12:00:00');
+  const back=i=>{const x=new Date(base);x.setDate(x.getDate()-i);return x};
+  let streak=0;for(let i=got?0:1;d.nights[iso(back(i))]>0;i++)streak++;
+  $('.cheer',c).textContent=!ok?'':got===2?`超棒！9:30 前就上床了${streak>1?`，連續 ${streak} 晚`:''}`:got===1?`做到了！${streak>1?`連續 ${streak} 晚早睡`:'明天挑戰 9:30'}`:streak?`已經連續 ${streak} 晚，今晚繼續！`:'今晚 10 點前上床，就有胡蘿蔔';
+  $('.week',c).innerHTML=[6,5,4,3,2,1,0].map(i=>{const x=back(i),v=d.nights[iso(x)]||0;return `<div class="${v?'got':''}">${x.getMonth()+1}/${x.getDate()}<span>${v?'+'+Number(v):''}</span></div>`}).join('');
+  const n=+$('input',c).value,valid=Number.isInteger(n)&&n>=1&&n<=bal;
+  const rb=$('form button',c);rb.disabled=!ok||busy[id]||!valid;
+  rb.textContent=confirming[id]===n&&valid?`確定扣 ${n} 根`:'扣除';
+  $('.worth',c).textContent=valid?'= $'+n*10:ok&&n>bal?'胡蘿蔔不夠':'';
+  const rows=[...Object.entries(d.nights).filter(([,v])=>v).map(([date,v])=>({date,text:`${v===2?'9:30':'10:00'} 前上床 +${Number(v)}`})),
+    ...Object.entries(d.redeems).filter(([,r])=>r.n).map(([key,r])=>({date:r.date,key,text:`兌換 −${Number(r.n)}（$${r.n*10}）`}))]
+    .sort((a,b)=>b.date.localeCompare(a.date)).slice(0,20);
+  const ul=$('ul',c);ul.textContent='';
+  if(!rows.length)ul.innerHTML='<li class="mute">還沒有紀錄</li>';
+  for(const r of rows){
+    const li=document.createElement('li'),s=document.createElement('span');
+    s.textContent=r.date.slice(5).replace('-','/')+'　'+r.text;li.append(s);
+    if(r.key){const b=document.createElement('button');b.className='link';b.textContent='撤銷';b.disabled=busy[id];
+      b.onclick=()=>save(id,{redeems:{[r.key]:{n:0}}},'已撤銷兌換，胡蘿蔔加回去了');li.append(b)}
+    ul.append(li);
+  }
+}
+const all=()=>KIDS.forEach(([id])=>render(id));
+night.onchange=()=>{touched=true;if(!night.value||night.value>tonight())night.value=tonight();all()};
+setInterval(()=>{night.max=tonight();if(!touched&&night.value!==tonight()){night.value=tonight();all()}},60000);
+all();
+
+(async()=>{
+  const slow=setTimeout(()=>$('#status').textContent='暫時讀不到紀錄，請確認網路和登入狀態。',10000);
+  db=window.claude?await window.claude.use('db'):null;
+  if(!db){clearTimeout(slow);$('#status').textContent='這個畫面無法存取紀錄，請登入 Claude 後開啟網頁。';return}
+  for(const [id] of KIDS)db.doc('kids/'+id).onSnapshot(s=>{
+    if(s.metadata.fromCache&&!s.exists)return;
+    state[id]=s.exists?s.data():null;
+    if(!s.metadata.fromCache)ready[id]=true;
+    if(KIDS.every(([k])=>ready[k])){clearTimeout(slow);if(/讀/.test($('#status').textContent))$('#status').textContent=''}
+    render(id);
+  },()=>{clearTimeout(slow);ready[id]=false;$('#status').textContent='紀錄讀取中斷，請重新整理網頁。';render(id)});
+})();
+</script>
+
+</body></html>
